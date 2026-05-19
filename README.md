@@ -1,0 +1,2 @@
+# projetinho simples de python da facul
+tu logga os atos já lidos da webcomic e eles ficam salvos. dá pra atualizar, mudando nome do ato, se ele não foi lido completamente, etc - e também deletar ou sla tu vê ai tmj emojis emojis emojisssss <3
